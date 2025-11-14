@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Планирай своето пътуване</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="wrapper">
+
+<header>
+    <h1>Планирай своето пътуване</h1>
+    <nav>
+        <a href="index.html">Начало</a>
+        <a href="info.html">Планиране</a>
+        <a href="galery.html">Галерия</a>
+    </nav>
+</header>
+
+<main class="info-layout">
+    <article>
+        <h2>Нека подготвим твоето следващо приключение</h2>
+        <p>
+            Планирането на пътуване е магично преживяване: избор на дестинация,
+            откриване на скрити места и усещане, че се подготвяш за нещо специално.
+        </p>
+
+        <h3>Форма за мечтано пътуване</h3>
+
+        <form>
+
+            <div class="form-field">
+                <label for="name">Име:</label>
+                <input id="name" type="text" placeholder="Въведи име" required>
+            </div>
+
+            <div class="form-field">
+                <label for="country">Мечтана дестинация:</label>
+                <input id="country" type="text" placeholder="Напр. Франция" required>
+            </div>
+
+            <div class="form-field">
+                <label for="month">Предпочитан месец:</label>
+                <input id="month" type="month">
+            </div>
+
+            <div class="form-field">
+                <label for="type">Тип пътуване:</label>
+                <select id="type">
+                    <option>Градски туризъм</option>
+                    <option>Плажна почивка</option>
+                    <option>Планина</option>
+                    <option>Културни забележителности</option>
+                </select>
+            </div>
+
+            <div class="form-field">
+                <label for="budget">Бюджет (лв.):</label>
+                <input id="budget" type="number" min="0">
+            </div>
+
+            <div class="form-field form-field-wide">
+                <label for="message">Допълнителни желания:</label>
+                <textarea id="message" rows="3"></textarea>
+            </div>
+
+            <button type="submit">Изпрати</button>
+
+        </form>
+    </article>
+
+    <aside>
+        <h3>Полезни съвети</h3>
+        <ul>
+            <li>Проверявай времето преди отпътуване.</li>
+            <li>Носи копие на документите си.</li>
+            <li>Избирай удобни обувки.</li>
+            <li>Прави снимки – спомените избледняват.</li>
+        </ul>
+    </aside>
+</main>
+
+<footer>
+    <p>© 2025 Йоана Неделчева</p>
+</footer>
+
+</div>
+
+</body>
+</html>
